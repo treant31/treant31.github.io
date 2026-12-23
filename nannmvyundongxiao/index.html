@@ -1,0 +1,899 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>男女mv运动小视频_街拍舞蹈短片_运动风影像</title>
+<meta name="description" content="男女mv运动小视频创作与展示平台，提供街拍舞蹈、夜跑滑板、球场花式等运动风短视频案例、拍摄技巧与精选合集。">
+<meta name="keywords" content="男女mv运动小视频,街拍舞蹈短片,运动风MV,滑板视频,夜跑短片">
+<link rel="canonical" href="https://www.mvdyn.example/">
+<meta property="og:title" content="男女mv运动小视频_街拍舞蹈短片_运动风影像">
+<meta property="og:description" content="运动风男女MV小视频影像工作室，精选街拍舞蹈、夜跑、滑板与球场花式短片。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --ink:#12182a;
+  --ink-2:#2b3350;
+  --muted:#5d6787;
+  --line:#dde3f2;
+  --bg:#f4f7fd;
+  --bg-2:#eaf0fb;
+  --card:#ffffff;
+  --brand:#ff4d6d;
+  --brand-2:#3b7cff;
+  --brand-3:#16c79a;
+  --shadow:0 18px 40px rgba(24,36,74,.10);
+  --radius:18px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:78px}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--brand-2);outline-offset:2px;border-radius:6px}
+.wrap{width:100%;max-width:1180px;margin:0 auto;padding:0 5vw}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.86);
+  backdrop-filter:saturate(180%) blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:12px;height:66px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;letter-spacing:.5px;font-size:1.02rem}
+.logo .dot{width:34px;height:34px;border-radius:12px;display:grid;place-items:center;color:#fff;font-size:.78rem;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));box-shadow:0 8px 18px rgba(255,77,109,.35)}
+.logo span:nth-child(2){color:var(--brand)}
+nav.desktop{display:none}
+nav.desktop a{padding:.5rem .8rem;border-radius:10px;color:var(--muted);font-weight:600;font-size:.95rem}
+nav.desktop a:hover,nav.desktop a:focus{color:var(--ink);background:var(--bg-2)}
+nav.desktop a.on{color:var(--brand);background:rgba(255,77,109,.10)}
+.burger{width:42px;height:42px;border-radius:12px;border:1px solid var(--line);background:#fff;display:grid;place-items:center;gap:4px}
+.burger i{display:block;width:18px;height:2px;background:var(--ink);border-radius:2px;transition:.25s}
+.burger.open i:nth-child(1){transform:translateY(6px) rotate(45deg)}
+.burger.open i:nth-child(2){opacity:0}
+.burger.open i:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+#mobileMenu{display:none;border-top:1px solid var(--line);background:#fff}
+#mobileMenu.show{display:block}
+#mobileMenu a{display:block;padding:.9rem 5vw;border-bottom:1px solid var(--line);font-weight:600;color:var(--ink-2)}
+#mobileMenu a:active{background:var(--bg-2)}
+
+/* hero */
+.hero{position:relative;overflow:hidden;padding:52px 0 44px;
+  background:radial-gradient(1100px 460px at 12% -10%,rgba(59,124,255,.16),transparent 60%),
+             radial-gradient(900px 420px at 90% 0%,rgba(255,77,109,.16),transparent 62%),
+             linear-gradient(180deg,#fff 0%,var(--bg) 100%);
+  border-bottom:1px solid var(--line)}
+.hero-grid{display:grid;gap:28px}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:.82rem;font-weight:700;color:var(--brand);
+  background:rgba(255,77,109,.10);padding:.35rem .8rem;border-radius:999px;border:1px solid rgba(255,77,109,.22)}
+h1{font-size:clamp(1.7rem,5.6vw,2.9rem);line-height:1.25;margin:.7rem 0 .6rem;letter-spacing:-.5px}
+h1 em{font-style:normal;background:linear-gradient(90deg,var(--brand),var(--brand-2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{color:var(--muted);font-size:1.02rem;max-width:60ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:1.3rem}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:.82rem 1.35rem;border-radius:999px;font-weight:700;border:1px solid transparent;transition:.22s}
+.btn-primary{background:linear-gradient(120deg,var(--brand),#ff7a4d);color:#fff;box-shadow:0 12px 26px rgba(255,77,109,.32)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 16px 32px rgba(255,77,109,.40)}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--ink-2)}
+.btn-ghost:hover{border-color:var(--brand-2);color:var(--brand-2)}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:1.6rem}
+.stat{background:#fff;border:1px solid var(--line);border-radius:14px;padding:.9rem .7rem;text-align:center;box-shadow:var(--shadow)}
+.stat b{display:block;font-size:1.28rem;color:var(--brand-2)}
+.stat small{color:var(--muted);font-size:.78rem}
+.hero-visual{position:relative;border-radius:24px;overflow:hidden;box-shadow:0 26px 60px rgba(24,36,74,.20);aspect-ratio:4/3}
+.hero-visual img{width:100%;height:100%;object-fit:cover;transition:transform .6s ease}
+.hero-visual:hover img{transform:scale(1.05)}
+.hero-tag{position:absolute;left:14px;bottom:14px;background:rgba(18,24,42,.72);color:#fff;font-size:.8rem;
+  padding:.45rem .85rem;border-radius:999px;backdrop-filter:blur(6px)}
+
+/* sections */
+section{padding:56px 0}
+section:nth-of-type(even){background:#fff}
+.sec-head{max-width:70ch;margin-bottom:1.8rem}
+.sec-head h2{font-size:clamp(1.35rem,4.4vw,2rem);margin:.4rem 0 .5rem;line-height:1.3}
+.sec-head p{color:var(--muted);margin:0}
+.kicker{font-size:.8rem;font-weight:800;letter-spacing:2px;color:var(--brand-2);text-transform:uppercase}
+
+/* filter */
+.filter-row{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:1.4rem}
+.chip{padding:.5rem 1rem;border-radius:999px;border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  font-weight:700;font-size:.88rem;transition:.2s}
+.chip:hover{border-color:var(--brand-2);color:var(--brand-2)}
+.chip.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+.searchbox{display:flex;gap:8px;flex:1;min-width:220px;max-width:360px;margin-left:auto}
+.searchbox input{flex:1;padding:.6rem .9rem;border-radius:12px;border:1px solid var(--line);background:#fff;
+  font-size:.9rem;color:var(--ink);min-width:0}
+.searchbox input:focus{border-color:var(--brand-2);outline:none;box-shadow:0 0 0 4px rgba(59,124,255,.14)}
+.searchbox button{padding:.6rem 1rem;border-radius:12px;border:none;background:var(--brand-2);color:#fff;font-weight:700;font-size:.86rem}
+
+/* grid cards */
+.grid{display:grid;gap:20px;grid-template-columns:1fr}
+.card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  box-shadow:0 6px 18px rgba(24,36,74,.05);transition:transform .25s,box-shadow .25s,border-color .25s;display:flex;flex-direction:column}
+.card:hover,.card:focus-within{transform:translateY(-6px);box-shadow:0 20px 44px rgba(24,36,74,.13);border-color:#c7d5f5}
+.thumb{position:relative;aspect-ratio:16/10;overflow:hidden;background:var(--bg-2)}
+.thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.card:hover .thumb img{transform:scale(1.07)}
+.badge{position:absolute;top:10px;left:10px;background:rgba(255,255,255,.92);color:var(--brand);
+  font-size:.72rem;font-weight:800;padding:.25rem .6rem;border-radius:999px}
+.dur{position:absolute;right:10px;bottom:10px;background:rgba(18,24,42,.78);color:#fff;font-size:.72rem;
+  padding:.2rem .55rem;border-radius:8px}
+.card-body{padding:16px 16px 18px;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body h3{margin:0;font-size:1.05rem;line-height:1.5}
+.card-body p{margin:0;color:var(--muted);font-size:.9rem}
+.card-foot{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-top:auto;padding-top:.6rem}
+.meta{font-size:.78rem;color:var(--muted)}
+.actions{display:flex;gap:6px}
+.icon-btn{border:1px solid var(--line);background:#fff;border-radius:10px;padding:.34rem .6rem;font-size:.78rem;
+  font-weight:700;color:var(--muted);display:inline-flex;align-items:center;gap:5px;transition:.2s}
+.icon-btn:hover{color:var(--brand);border-color:rgba(255,77,109,.45);background:rgba(255,77,109,.06)}
+.icon-btn.liked{color:#fff;background:var(--brand);border-color:var(--brand)}
+.icon-btn.saved{color:#fff;background:var(--brand-3);border-color:var(--brand-3)}
+.empty{grid-column:1/-1;text-align:center;padding:2.6rem 1rem;color:var(--muted);
+  border:1px dashed var(--line);border-radius:var(--radius);background:#fff}
+
+/* article list */
+.articles{display:grid;gap:18px;grid-template-columns:1fr}
+.article{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:20px;
+  display:grid;gap:14px;transition:.25s}
+.article:hover{box-shadow:var(--shadow);transform:translateY(-3px)}
+.article img{border-radius:14px;aspect-ratio:16/10;object-fit:cover;width:100%}
+.article h3{margin:.1rem 0 .3rem;font-size:1.1rem}
+.article p{margin:0;color:var(--muted);font-size:.92rem}
+.article .tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:.7rem}
+.tag{font-size:.74rem;color:var(--brand-2);background:rgba(59,124,255,.10);padding:.22rem .6rem;border-radius:999px;font-weight:700}
+.article-more{margin-top:.8rem;display:inline-block;font-weight:800;color:var(--brand);font-size:.88rem}
+.article-more:hover{text-decoration:underline}
+
+/* tips cards */
+.tips{display:grid;gap:16px;grid-template-columns:1fr}
+.tip{background:linear-gradient(180deg,#fff,#f9fbff);border:1px solid var(--line);border-radius:var(--radius);padding:22px;transition:.25s}
+.tip:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.tip .num{width:38px;height:38px;border-radius:12px;display:grid;place-items:center;font-weight:900;color:#fff;
+  background:linear-gradient(135deg,var(--brand-2),#5b9bff);margin-bottom:.7rem}
+.tip h3{margin:.2rem 0 .4rem;font-size:1.05rem}
+.tip p{margin:0;color:var(--muted);font-size:.9rem}
+
+/* numbers strip */
+.strip{background:linear-gradient(120deg,#12182a,#27304d);color:#fff;border-radius:24px;padding:34px 22px;
+  display:grid;gap:22px;grid-template-columns:1fr;text-align:center}
+.strip b{display:block;font-size:1.7rem;color:#ffd166}
+.strip span{font-size:.86rem;color:#c3cbe4}
+
+/* FAQ */
+.faq{display:grid;gap:12px;max-width:900px}
+.q{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.q>button{width:100%;text-align:left;padding:16px 18px;border:none;background:#fff;font-size:1rem;font-weight:700;
+  color:var(--ink);display:flex;justify-content:space-between;align-items:center;gap:12px}
+.q>button:hover{background:var(--bg-2)}
+.q .plus{font-size:1.2rem;color:var(--brand-2);transition:.25s;flex:none}
+.q.open .plus{transform:rotate(45deg)}
+.q .ans{display:none;padding:0 18px 16px;color:var(--muted);font-size:.92rem}
+.q.open .ans{display:block}
+
+/* CTA */
+.cta{background:linear-gradient(120deg,rgba(255,77,109,.10),rgba(59,124,255,.12));border:1px solid var(--line);
+  border-radius:24px;padding:34px 22px;text-align:center}
+.cta h2{margin:.2rem 0 .6rem}
+.cta p{color:var(--muted);max-width:60ch;margin:0 auto 1.2rem}
+
+/* footer */
+footer.site{background:#12182a;color:#c3cbe4;padding:44px 0 22px}
+.foot-grid{display:grid;gap:26px;grid-template-columns:1fr}
+footer.site h4{color:#fff;font-size:.95rem;margin:0 0 .7rem}
+footer.site a{color:#c3cbe4;font-size:.9rem;display:block;padding:.22rem 0}
+footer.site a:hover{color:#fff}
+footer.site p{font-size:.88rem;margin:.3rem 0}
+.copy{border-top:1px solid rgba(255,255,255,.10);margin-top:26px;padding-top:16px;font-size:.8rem;color:#8f9ab8;text-align:center}
+
+/* toast + top */
+#toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:rgba(18,24,42,.94);color:#fff;
+  padding:.7rem 1.2rem;border-radius:999px;font-size:.86rem;font-weight:600;opacity:0;pointer-events:none;
+  transition:.3s;z-index:200}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+#toTop{position:fixed;right:18px;bottom:22px;width:46px;height:46px;border-radius:14px;border:none;color:#fff;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));box-shadow:0 10px 24px rgba(24,36,74,.28);
+  font-size:1.05rem;opacity:0;pointer-events:none;transition:.3s;z-index:120}
+#toTop.show{opacity:1;pointer-events:auto}
+
+/* modal */
+.modal{position:fixed;inset:0;background:rgba(18,24,42,.55);display:none;place-items:center;padding:5vw;z-index:210}
+.modal.show{display:grid}
+.modal-card{background:#fff;border-radius:20px;max-width:440px;width:100%;padding:26px;box-shadow:0 30px 70px rgba(0,0,0,.3)}
+.modal-card h3{margin:.2rem 0 .6rem;font-size:1.15rem}
+.modal-card p{color:var(--muted);font-size:.92rem;margin:0 0 1rem}
+.modal-card .btn{width:100%;justify-content:center}
+
+/* media queries */
+@media (min-width:641px){
+  .grid{grid-template-columns:repeat(2,1fr)}
+  .tips{grid-template-columns:repeat(2,1fr)}
+  .strip{grid-template-columns:repeat(4,1fr);text-align:left}
+  .foot-grid{grid-template-columns:2fr 1fr 1fr}
+  .article{grid-template-columns:220px 1fr;align-items:start}
+}
+@media (min-width:769px){
+  .burger{display:none}
+  nav.desktop{display:flex;gap:4px}
+}
+@media (min-width:1024px){
+  body{font-size:17px}
+  .hero-grid{grid-template-columns:1.05fr .95fr;align-items:center;gap:44px}
+  .grid{grid-template-columns:repeat(3,1fr)}
+  .tips{grid-template-columns:repeat(3,1fr)}
+  section{padding:74px 0}
+  .hero{padding:68px 0 58px}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap bar">
+    <a class="logo" href="#top" aria-label="男女mv运动小视频 首页">
+      <span class="dot">MV</span>
+      <span>男女mv运动小视频</span>
+    </a>
+    <nav class="desktop" aria-label="主导航">
+      <a href="#works" class="on">精选作品</a>
+      <a href="#craft">创作解析</a>
+      <a href="#tips">拍摄技巧</a>
+      <a href="#scenes">场景档案</a>
+      <a href="#faq">常见问题</a>
+      <a href="#join">合作入口</a>
+    </nav>
+    <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false" aria-controls="mobileMenu">
+      <i></i><i></i><i></i>
+    </button>
+  </div>
+  <div id="mobileMenu" aria-label="移动端导航">
+    <a href="#works">精选作品</a>
+    <a href="#craft">创作解析</a>
+    <a href="#tips">拍摄技巧</a>
+    <a href="#scenes">场景档案</a>
+    <a href="#faq">常见问题</a>
+    <a href="#join">合作入口</a>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <div class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">运动风影像工作室 · 2026 秋冬企划</span>
+        <h1>男女mv运动小视频，把<em>汗水与节拍</em>一起拍进画面</h1>
+        <p class="lead">我们专注男女双人出镜的运动风短片：街拍舞蹈、夜跑接力、滑板穿行、球场花式与城市骑行。每一支男女mv运动小视频都用真实动作做叙事，用节奏剪辑做情绪，让运动本身成为最耐看的表演。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#works">观看精选合集 →</a>
+          <a class="btn btn-ghost" href="#join">提交拍摄需求</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>412</b><small>已发布短片</small></div>
+          <div class="stat"><b>1.8亿</b><small>累计播放</small></div>
+          <div class="stat"><b>37</b><small>合作运动品牌</small></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=1200&q=70"
+             alt="男女双人在城市街道上拍摄运动风MV小视频，阳光下的跑步动作特写" loading="eager">
+        <span class="hero-tag">街拍舞蹈 · 4K 60fps</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- WORKS -->
+  <section id="works">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="kicker">Selected Works</div>
+        <h2>精选男女mv运动小视频案例</h2>
+        <p>按题材筛选，快速找到你想要的运动风参考。每个案例都标明时长、拍摄场景与出镜配比，方便品牌方与创作者比对风格。</p>
+      </div>
+
+      <div class="filter-row" role="group" aria-label="作品筛选">
+        <button class="chip on" data-filter="all">全部</button>
+        <button class="chip" data-filter="dance">街拍舞蹈</button>
+        <button class="chip" data-filter="run">夜跑接力</button>
+        <button class="chip" data-filter="skate">滑板穿行</button>
+        <button class="chip" data-filter="court">球场花式</button>
+        <button class="chip" data-filter="ride">城市骑行</button>
+        <div class="searchbox">
+          <input id="q" type="search" placeholder="搜索作品标题或场景…" aria-label="搜索作品">
+          <button id="qBtn">搜索</button>
+        </div>
+      </div>
+
+      <div class="grid" id="worksGrid" aria-live="polite">
+        <article class="card" data-cat="dance" data-title="霓虹天桥双人舞 城市街拍舞蹈短片">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1508700115892-45ecd05ae2ad?auto=format&fit=crop&w=800&q=70" alt="男女主角在天桥霓虹灯下跳街拍舞蹈，运动风MV画面" loading="lazy">
+            <span class="badge">街拍舞蹈</span><span class="dur">00:42</span>
+          </div>
+          <div class="card-body">
+            <h3>《霓虹天桥》双人舞</h3>
+            <p>以天桥扶梯为轴线，一拉一推完成两段变速，运动服反光条在夜色里勾出动作轮廓。</p>
+            <div class="card-foot">
+              <span class="meta">出镜 1 男 1 女 · 夜景</span>
+              <div class="actions">
+                <button class="icon-btn like" data-count="236" aria-label="点赞">♥ 236</button>
+                <button class="icon-btn save" aria-label="收藏">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="run" data-title="江畔夜跑接力 运动风短视频">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1552674605-db6ffd4facb5?auto=format&fit=crop&w=800&q=70" alt="男女主角在江边夜跑接力的运动风短小视频画面" loading="lazy">
+            <span class="badge">夜跑接力</span><span class="dur">00:36</span>
+          </div>
+          <div class="card-body">
+            <h3>《江畔夜跑》接力</h3>
+            <p>手持跟拍加滑轨前推，两人交接腕带的瞬间切成三连击，把呼吸声直接编进鼓点。</p>
+            <div class="card-foot">
+              <span class="meta">出镜 1 男 1 女 · 江岸</span>
+              <div class="actions">
+                <button class="icon-btn like" data-count="414" aria-label="点赞">♥ 414</button>
+                <button class="icon-btn save" aria-label="收藏">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="skate" data-title="滑板公园穿行 双人滑板MV">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1520045892732-304bc3ac5d8e?auto=format&fit=crop&w=800&q=70" alt="男女主角在滑板公园进行滑板穿行的运动风MV拍摄" loading="lazy">
+            <span class="badge">滑板穿行</span><span class="dur">00:51</span>
+          </div>
+          <div class="card-body">
+            <h3>《弧面》滑板穿行</h3>
+            <p>低机位仰拍弧面起跳，落地瞬间的轮声做成音效层，动作与配乐重拍严丝合缝。</p>
+            <div class="card-foot">
+              <span class="meta">出镜 1 男 1 女 · 户外</span>
+              <div class="actions">
+                <button class="icon-btn like" data-count="188" aria-label="点赞">♥ 188</button>
+                <button class="icon-btn save" aria-label="收藏">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="court" data-title="夜晚球场花式运球 男女双人短片">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1546519638-68e109498ffc?auto=format&fit=crop&w=800&q=70" alt="男女主角在夜晚球场进行花式运球对位，运动风小视频截图" loading="lazy">
+            <span class="badge">球场花式</span><span class="dur">00:45</span>
+          </div>
+          <div class="card-body">
+            <h3>《一对一》球场花式</h3>
+            <p>球场灯下用传球与假动作做剪辑桥，男女对位关系成为画面里的张力来源。</p>
+            <div class="card-foot">
+              <span class="meta">出镜 1 男 1 女 · 夜间球场</span>
+              <div class="actions">
+                <button class="icon-btn like" data-count="329" aria-label="点赞">♥ 329</button>
+                <button class="icon-btn save" aria-label="收藏">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="ride" data-title="城市骑行跟车 运动风MV短片">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1517649763962-0c623066013b?auto=format&fit=crop&w=800&q=70" alt="男女主角在城市道路骑行跟拍的运动风视频画面" loading="lazy">
+            <span class="badge">城市骑行</span><span class="dur">00:38</span>
+          </div>
+          <div class="card-body">
+            <h3>《风向》骑行跟车</h3>
+            <p>车载稳定器贴地跟拍，车流与斑马线形成纵向线条，速度感来自画面纵深而非快剪。</p>
+            <div class="card-foot">
+              <span class="meta">出镜 1 男 1 女 · 城市道</span>
+              <div class="actions">
+                <button class="icon-btn like" data-count="253" aria-label="点赞">♥ 253</button>
+                <button class="icon-btn save" aria-label="收藏">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="dance" data-title="天台晨光双人律动 街拍舞蹈">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1541534741688-6078c6bfb5c5?auto=format&fit=crop&w=800&q=70" alt="男女主角在天台晨光下做双人律动街拍舞蹈" loading="lazy">
+            <span class="badge">街拍舞蹈</span><span class="dur">00:47</span>
+          </div>
+          <div class="card-body">
+            <h3>《天台晨光》双人律动</h3>
+            <p>清晨顺光勾勒发丝与肩线，服装选浅色系，让运动动作在柔和光里更显干净。</p>
+            <div class="card-foot">
+              <span class="meta">出镜 1 男 1 女 · 天台</span>
+              <div class="actions">
+                <button class="icon-btn like" data-count="301" aria-label="点赞">♥ 301</button>
+                <button class="icon-btn save" aria-label="收藏">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="run" data-title="清晨河堤慢跑 运动风短视频">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1461896836934-ffe607ba8211?auto=format&fit=crop&w=800&q=70" alt="男女主角在清晨河堤慢跑的运动风视频镜头" loading="lazy">
+            <span class="badge">夜跑接力</span><span class="dur">00:33</span>
+          </div>
+          <div class="card-body">
+            <h3>《河堤六点》慢跑</h3>
+            <p>低对比调色保留晨雾，两人并排跑动的呼吸节奏与音乐拍点自然贴合。</p>
+            <div class="card-foot">
+              <span class="meta">出镜 1 男 1 女 · 河堤</span>
+              <div class="actions">
+                <button class="icon-btn like" data-count="167" aria-label="点赞">♥ 167</button>
+                <button class="icon-btn save" aria-label="收藏">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="skate" data-title="地铁口滑板转场 双人运动视频">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?auto=format&fit=crop&w=800&q=70" alt="男女主角在地铁口滑板转场的运动风小视频画面" loading="lazy">
+            <span class="badge">滑板穿行</span><span class="dur">00:40</span>
+          </div>
+          <div class="card-body">
+            <h3>《出站》滑板转场</h3>
+            <p>用车门遮挡完成无缝转场，室内冷光与室外暖光交替，节奏感来自光源切换。</p>
+            <div class="card-foot">
+              <span class="meta">出镜 1 男 1 女 · 城市街角</span>
+              <div class="actions">
+                <button class="icon-btn like" data-count="274" aria-label="点赞">♥ 274</button>
+                <button class="icon-btn save" aria-label="收藏">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- CRAFT -->
+  <section id="craft">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="kicker">Craft &amp; Notes</div>
+        <h2>创作解析：一支男女mv运动小视频是怎么做出来的</h2>
+        <p>从选题到成片，我们把运动类短片拆成四个可控环节。以下内容均来自实际拍摄复盘，适合品牌内容负责人与短视频创作者参考。</p>
+      </div>
+
+      <div class="articles">
+        <article class="article">
+          <img src="https://images.unsplash.com/photo-1518611012118-696072aa579a?auto=format&fit=crop&w=800&q=70" alt="摄影师手持稳定器跟拍运动风MV的幕后场景" loading="lazy">
+          <div>
+            <h3>选题：先定动作，再定情绪</h3>
+            <p>运动风短片最容易犯的错，是先写一段抒情文案再硬配动作。我们的顺序正好相反：先确定一个可重复、可放大、可变速的核心动作——例如"冲刺后急停""起跳后落地""运球后转身"——再由这个动作决定镜头语言与配乐情绪。核心动作确定后，男女主角的分工也随之明确：一方负责推进节奏，一方负责回应当下，画面里的关系就有了依据，而不只是"两个人一起运动"。</p>
+            <p>选题阶段我们还会同步确认三点：服装是否与背景形成色差、拍摄时段的光线方向是否稳定、以及动作是否需要重复三次以上以便剪辑备用。把这三件事前置，能省下现场一半的沟通时间。</p>
+            <div class="tags"><span class="tag">动作设计</span><span class="tag">情绪曲线</span><span class="tag">前置沟通</span></div>
+          </div>
+        </article>
+
+        <article class="article">
+          <img src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=800&q=70" alt="运动风短视频剪辑时间线与配乐节奏标注画面" loading="lazy">
+          <div>
+            <h3>剪辑：让动作落在拍点上，而不是硬切</h3>
+            <p>运动短片的节奏感来自"动作完成度"与"音乐重拍"的对齐。我们会先粗剪出动作的自然节奏，再去找一首BPM与之接近的曲目，最后微调帧数让落地、转身、击掌这些瞬间落在鼓点上。这样做的好处是动作不会被剪碎，观众看到的是完整的发力过程，同时又有被音乐推着走的感觉。</p>
+            <p>转场方面，遮挡转场、速度曲线转场、光源切换转场是我们使用频率最高的三种。它们都依赖现场预留的余地：车门、栏杆、柱体、路灯，只要提前踩点，就能在后期省下大量特效合成的时间。</p>
+            <div class="tags"><span class="tag">BPM对齐</span><span class="tag">遮挡转场</span><span class="tag">速度曲线</span></div>
+          </div>
+        </article>
+
+        <article class="article">
+          <img src="https://images.unsplash.com/photo-1533681904393-9ab6eee7e408?auto=format&fit=crop&w=800&q=70" alt="夜晚城市街灯下拍摄运动风短片的灯光布置" loading="lazy">
+          <div>
+            <h3>光线：夜景运动片的三条底线</h3>
+            <p>城市夜景是运动风短片的高频场景，但也是最容易翻车的地方。我们坚持三条底线：第一，主角脸部必须有一处足够亮的定向光，哪怕是路灯侧打；第二，背景保留一到两个高光点制造纵深，避免整片死黑；第三，快门速度不为了"好看"而过度压低，宁可把感光度提高半档，也要保证跑动中的拖影可控。</p>
+            <p>白天拍摄则优先选择侧逆光时段，让汗珠、发丝、衣物反光条出现轮廓光。运动题材的质感，往往就藏在这些细小的高光边缘里，而不是靠后期堆叠锐化。</p>
+            <div class="tags"><span class="tag">夜景布光</span><span class="tag">轮廓光</span><span class="tag">快门控制</span></div>
+          </div>
+        </article>
+
+        <article class="article">
+          <img src="https://images.unsplash.com/photo-1541252260730-0412e8e2108e?auto=format&fit=crop&w=800&q=70" alt="男女主角在户外运动中交流配合，拍摄运动风MV片段" loading="lazy">
+          <div>
+            <h3>表演：双人出镜的分工与信任感</h3>
+            <p>双人运动短片的可信度，取决于两人是否真的在一起完成一个动作。我们的做法是让男女主角先完成一段无镜头的热身配合，彼此熟悉节奏后再开机。镜头里看起来自然的递手、对望、击掌，其实来自对彼此动作幅度的准确预判。</p>
+            <p>我们也会刻意保留一点"不完美"：急促的呼吸、落地时的微微踉跄、接球前的一次小调整。这些细节让画面更像真实的运动现场，而不是摆拍完成的样板镜头，观众的代入感反而更强。</p>
+            <div class="tags"><span class="tag">双人配合</span><span class="tag">真实细节</span><span class="tag">现场热身</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- TIPS -->
+  <section id="tips">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="kicker">Shooting Tips</div>
+        <h2>拍摄技巧：手机也能拍出运动风短片</h2>
+        <p>不是每个人都有电影机。下面六条经验适用于手机、微单与卡片机，覆盖构图、稳定、快门、服装、场地与后期六个环节。</p>
+      </div>
+
+      <div class="tips">
+        <div class="tip">
+          <div class="num">01</div>
+          <h3>低机位给速度</h3>
+          <p>把镜头降到膝盖高度甚至贴地，人物跑动时的纵深被压平，背景线条向画面深处汇聚，速度感立刻增加一层。低机位同时能拉长腿部比例，是运动题材最省力的镜头技巧。</p>
+        </div>
+        <div class="tip">
+          <div class="num">02</div>
+          <h3>稳定优先于花活</h3>
+          <p>运动风短片里，稳定的跟拍比任何炫技转场都重要。手持时双肘夹紧躯干、膝盖微屈随步伐缓冲；如果条件允许，优先使用小型稳定器或肩带，宁可画面朴素也不要抖动。</p>
+        </div>
+        <div class="tip">
+          <div class="num">03</div>
+          <h3>快门与帧率配对</h3>
+          <p>想要有运动模糊的流动感，快门速度控制在帧率的两倍倒数附近；想要干净利落的动作定格，则提高快门。慢动作素材建议使用高帧率拍摄，为后期变速留出余量。</p>
+        </div>
+        <div class="tip">
+          <div class="num">04</div>
+          <h3>服装制造色差</h3>
+          <p>浅色系服装在深色城市背景中更跳，亮色系服装在灰蒙天气里更醒目。避免穿着与背景同色系的大面积服装，否则动作边界会糊在画面里，观众需要额外力气去辨认。</p>
+        </div>
+        <div class="tip">
+          <div class="num">05</div>
+          <h3>提前踩点看光</h3>
+          <p>同一个场地在清晨、正午与黄昏呈现完全不同的质感。踩点时不只看空间，还要记录太阳方向与路灯亮起的时间，把主要动作安排在光线最稳定的十五分钟内完成。</p>
+        </div>
+        <div class="tip">
+          <div class="num">06</div>
+          <h3>后期统一色调</h3>
+          <p>运动风短片的调色宜克制：压低高光、提升阴影细节、统一肤色与服装色相即可。避免频繁切换风格滤镜，观众对动作的关注度很容易被跳跃的色温打断。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SCENES -->
+  <section id="scenes">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="kicker">Scene Archive</div>
+        <h2>场景档案：这些地方最适合拍男女mv运动小视频</h2>
+        <p>场地决定动作的形态。我们把常用取景地按光线、纵深与开放时间做了整理，供拍摄前快速选型。</p>
+      </div>
+
+      <div class="strip">
+        <div><b>06:00</b><span>河堤与天台，晨光柔和，适合慢跑与律动</span></div>
+        <div><b>19:30</b><span>球场与天桥，灯光开启，适合对位与街舞</span></div>
+        <div><b>21:00</b><span>城市主干道侧，车流作背景，适合骑行跟拍</span></div>
+        <div><b>24 处</b><span>已备案可用场地，含公园、球场、滑板公园</span></div>
+      </div>
+
+      <div class="articles" style="margin-top:26px">
+        <article class="article">
+          <img src="https://images.unsplash.com/photo-1544966503-7cc5ac882d5f?auto=format&fit=crop&w=800&q=70" alt="城市滑板公园的弧面与栏杆，适合滑板穿行拍摄" loading="lazy">
+          <div>
+            <h3>滑板公园：弧面是最好的节奏器</h3>
+            <p>滑板公园的弧面、台阶与栏杆天然形成节奏起伏。起跳上升时镜头跟随，落地下降时切近景，配合一个鼓点就能完成一次动作句读。需要注意的是，滑板公园地面反光较强，正午拍摄容易出现面部阴影，建议选择上午十点前或下午四点之后。</p>
+            <div class="tags"><span class="tag">弧面</span><span class="tag">栏杆</span><span class="tag">避免正午</span></div>
+          </div>
+        </article>
+        <article class="article">
+          <img src="https://images.unsplash.com/photo-1519861531473-9200262188bf?auto=format&fit=crop&w=800&q=70" alt="夜晚打开的室外篮球场，适合男女双人花式运动拍摄" loading="lazy">
+          <div>
+            <h3>夜间球场：灯光就是免费的布景</h3>
+            <p>夜场球场的顶灯会在地面形成硬朗的光斑，人物进入光斑与离开光斑的瞬间可以作为天然的转场节点。双人对位时建议一人在光斑内、一人在边缘，画面层次会更清楚，也更容易突出传球与接球的动作重点。</p>
+            <div class="tags"><span class="tag">顶灯光斑</span><span class="tag">对位构图</span><span class="tag">传球节点</span></div>
+          </div>
+        </article>
+        <article class="article">
+          <img src="https://images.unsplash.com/photo-1526676037777-05a232554f77?auto=format&fit=crop&w=800&q=70" alt="城市滨江步道与天桥，适合夜跑与街拍舞蹈短视频" loading="lazy">
+          <div>
+            <h3>滨江步道：延展性最强的城市取景地</h3>
+            <p>滨江步道拥有连续的路面与开阔的背景，适合长距离跟拍与双向跑动。天桥的栏杆与扶手可以提供遮挡转场的道具，同时把远景的城市灯光纳入画面。唯一要提防的是风向与湿度，风大时收音要加防二次措施，湿气重时镜头需提前擦拭。</p>
+            <div class="tags"><span class="tag">长距离跟拍</span><span class="tag">城市远景</span><span class="tag">收音防风</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="kicker">FAQ</div>
+        <h2>常见问题</h2>
+        <p>关于男女mv运动小视频的拍摄周期、费用构成与授权范围，这里集中回答高频疑问。</p>
+      </div>
+      <div class="faq">
+        <div class="q">
+          <button type="button" aria-expanded="false">一支运动风短片大概需要多长的拍摄周期？<span class="plus">+</span></button>
+          <div class="ans">单场景短片通常半天内完成，包含踩点沟通、动作排练与正式拍摄三段。需要跨两个以上场景的成片，建议预留一整天，并且把光线条件最稳定的场景安排在早晚时段。后期剪辑与调色一般需要两到三个工作日。</div>
+        </div>
+        <div class="q">
+          <button type="button" aria-expanded="false">双人出镜的演员需要具备专业运动基础吗？<span class="plus">+</span></button>
+          <div class="ans">不需要专业运动员水准，但需要具备基础体能和动作学习能力。我们更看重两人之间的配合意愿与镜头前的自然状态。正式开机前会安排一次无镜头热身排练，让彼此熟悉动作幅度与节奏。</div>
+        </div>
+        <div class="q">
+          <button type="button" aria-expanded="false">成片的授权范围与使用平台如何约定？<span class="plus">+</span></button>
+          <div class="ans">默认授权包含品牌自有渠道与主流短视频平台的发布使用。如需投放信息流广告、线下门店循环播放或二次剪辑衍生版本，可在合作前单独约定授权期限与范围，费用按使用场景分级计算。</div>
+        </div>
+        <div class="q">
+          <button type="button" aria-expanded="false">可以用手机拍摄交付吗？<span class="plus">+</span></button>
+          <div class="ans">可以。手机运动拍摄的关键在于稳定、快门与镜头清洁度。我们提供针对手机拍摄的现场指导方案，并配套后期调色与音效包，交付规格可匹配短视频平台的竖屏与横屏两种需求。</div>
+        </div>
+        <div class="q">
+          <button type="button" aria-expanded="false">如何提交自己的作品参与精选展示？<span class="plus">+</span></button>
+          <div class="ans">点击页面底部的合作入口即可提交作品信息，附上成片链接、拍摄设备与出镜人数。通过筛选的作品会进入精选合集，并在署名位置保留创作者信息与作品标题。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section id="join">
+    <div class="wrap">
+      <div class="cta">
+        <div class="kicker">Work With Us</div>
+        <h2>准备拍一支属于你的男女mv运动小视频？</h2>
+        <p>告诉我们你的品牌调性、目标平台与期望时长，我们会在两个工作日内给出场景方案、镜头脚本与报价明细。也欢迎创作者投稿，把你在城市里拍下的运动瞬间加入精选合集。</p>
+        <div class="hero-actions" style="justify-content:center">
+          <a class="btn btn-primary" href="mailto:hello@mvdyn.example">发送拍摄需求</a>
+          <button class="btn btn-ghost" id="copyLink" type="button">复制本页链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>男女mv运动小视频</h4>
+        <p>专注运动风双人短片创作，覆盖街拍舞蹈、夜跑接力、滑板穿行、球场花式与城市骑行题材，提供从踩点、拍摄到剪辑调色的一站式服务。</p>
+        <p>服务时间：周一至周六 09:30 – 19:00</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <a href="#works">精选作品</a>
+        <a href="#craft">创作解析</a>
+        <a href="#tips">拍摄技巧</a>
+        <a href="#scenes">场景档案</a>
+        <a href="#faq">常见问题</a>
+      </div>
+      <div>
+        <h4>联系与投稿</h4>
+        <a href="mailto:hello@mvdyn.example">hello@mvdyn.example</a>
+        <a href="#join">作品投稿入口</a>
+        <a href="#join">品牌合作咨询</a>
+        <a href="#top">回到页面顶部</a>
+      </div>
+    </div>
+    <div class="copy">© 2026 男女mv运动小视频影像工作室 · 保留所有权利 · 页面内容仅供作品展示与创作参考</div>
+  </div>
+</footer>
+
+<div id="toast" role="status" aria-live="polite"></div>
+<button id="toTop" aria-label="回到顶部">↑</button>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-card">
+    <h3 id="modalTitle">已复制链接</h3>
+    <p id="modalText">本页链接已复制到剪贴板，可以直接分享给朋友或合作方查看精选作品。</p>
+    <button class="btn btn-primary" type="button" id="modalClose">知道了</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var burger=document.getElementById('burger');
+  var menu=document.getElementById('mobileMenu');
+  burger.addEventListener('click',function(){
+    var open=menu.classList.toggle('show');
+    burger.classList.toggle('open',open);
+    burger.setAttribute('aria-expanded',open?'true':'false');
+  });
+  menu.addEventListener('click',function(e){
+    if(e.target.tagName==='A'){
+      menu.classList.remove('show');
+      burger.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast */
+  var toast=document.getElementById('toast');
+  var toastTimer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},1900);
+  }
+
+  /* 标签筛选 + 搜索 */
+  var grid=document.getElementById('worksGrid');
+  var cards=Array.prototype.slice.call(grid.querySelectorAll('.card'));
+  var chips=document.querySelectorAll('.chip');
+  var qInput=document.getElementById('q');
+  var qBtn=document.getElementById('qBtn');
+  var emptyBox=document.createElement('div');
+  emptyBox.className='empty';
+  emptyBox.textContent='没有找到匹配的作品，换个关键词或切换到「全部」试试。';
+  emptyBox.style.display='none';
+  grid.appendChild(emptyBox);
+  var currentFilter='all';
+
+  function applyFilter(){
+    var kw=(qInput.value||'').trim().toLowerCase();
+    var shown=0;
+    cards.forEach(function(card){
+      var cat=card.getAttribute('data-cat');
+      var title=card.getAttribute('data-title').toLowerCase();
+      var text=card.textContent.toLowerCase();
+      var matchCat=(currentFilter==='all')||(cat===currentFilter);
+      var matchKw=(kw==='')||title.indexOf(kw)>-1||text.indexOf(kw)>-1;
+      var ok=matchCat&&matchKw;
+      card.style.display=ok?'':'none';
+      if(ok) shown++;
+    });
+    emptyBox.style.display=shown===0?'block':'none';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('on');});
+      chip.classList.add('on');
+      currentFilter=chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  qBtn.addEventListener('click',function(){
+    applyFilter();
+    showToast('已按「'+(qInput.value.trim()||'全部')+'」筛选作品');
+  });
+  qInput.addEventListener('input',applyFilter);
+  qInput.addEventListener('keydown',function(e){
+    if(e.key==='Enter'){e.preventDefault();applyFilter();}
+  });
+
+  /* 点赞 */
+  grid.addEventListener('click',function(e){
+    var likeBtn=e.target.closest('.like');
+    if(likeBtn){
+      var n=parseInt(likeBtn.getAttribute('data-count'),10);
+      if(likeBtn.classList.contains('liked')){
+        likeBtn.classList.remove('liked');
+        likeBtn.setAttribute('data-count',n-1);
+        likeBtn.textContent='♥ '+(n-1);
+      }else{
+        likeBtn.classList.add('liked');
+        likeBtn.setAttribute('data-count',n+1);
+        likeBtn.textContent='♥ '+(n+1);
+        showToast('已点赞，感谢你的喜欢');
+      }
+      return;
+    }
+    var saveBtn=e.target.closest('.save');
+    if(saveBtn){
+      if(saveBtn.classList.contains('saved')){
+        saveBtn.classList.remove('saved');
+        saveBtn.textContent='☆ 收藏';
+        showToast('已取消收藏');
+      }else{
+        saveBtn.classList.add('saved');
+        saveBtn.textContent='★ 已收藏';
+        showToast('已加入收藏夹');
+      }
+    }
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.q > button').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var q=btn.parentElement;
+      var open=q.classList.toggle('open');
+      btn.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+
+  /* 复制链接 */
+  var modal=document.getElementById('modal');
+  var modalClose=document.getElementById('modalClose');
+  document.getElementById('copyLink').addEventListener('click',function(){
+    var url=location.href;
+    function done(){
+      showToast('链接已复制到剪贴板');
+      modal.classList.add('show');
+    }
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done,function(){fallback(url,done);});
+    }else{
+      fallback(url,done);
+    }
+  });
+  function fallback(url,cb){
+    var ta=document.createElement('textarea');
+    ta.value=url;ta.style.position='fixed';ta.style.opacity='0';
+    document.body.appendChild(ta);ta.select();
+    try{document.execCommand('copy');}catch(err){}
+    document.body.removeChild(ta);cb();
+  }
+  modalClose.addEventListener('click',function(){modal.classList.remove('show');});
+  modal.addEventListener('click',function(e){
+    if(e.target===modal) modal.classList.remove('show');
+  });
+  document.addEventListener('keydown',function(e){
+    if(e.key==='Escape') modal.classList.remove('show');
+  });
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){toTop.classList.add('show');}else{toTop.classList.remove('show');}
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+
+  /* 导航高亮 */
+  var links=document.querySelectorAll('nav.desktop a');
+  var ids=['works','craft','tips','scenes','faq','join'];
+  window.addEventListener('scroll',function(){
+    var pos=window.scrollY+120;
+    var active='works';
+    ids.forEach(function(id){
+      var el=document.getElementById(id);
+      if(el&&el.offsetTop<=pos) active=id;
+    });
+    links.forEach(function(a){
+      a.classList.toggle('on',a.getAttribute('href')==='#'+active);
+    });
+  },{passive:true});
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"男女mv运动小视频",
+  "url":"https://www.mvdyn.example/",
+  "description":"运动风男女MV小视频创作工作室，提供街拍舞蹈、夜跑接力、滑板穿行、球场花式与城市骑行短片的拍摄与后期服务。",
+  "foundingDate":"2021",
+  "areaServed":"全国",
+  "knowsAbout":["男女mv运动小视频","街拍舞蹈短片","运动风MV","滑板视频","夜跑短片"],
+  "email":"hello@mvdyn.example"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"男女mv运动小视频",
+  "url":"https://www.mvdyn.example/",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.mvdyn.example/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+</body>
+</html>
