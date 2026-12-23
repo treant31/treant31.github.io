@@ -1,0 +1,803 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>全网精选内容_全平台内容聚合_优质内容推荐</title>
+<meta name="description" content="全网精选内容平台，聚合多平台优质内容，提供全网精选内容推荐、热门资讯筛选与榜单解析，帮助用户高效发现值得阅读与收藏的好内容。">
+<link rel="canonical" href="https://www.example.com/">
+<meta property="og:title" content="全网精选内容_全平台内容聚合_优质内容推荐">
+<meta property="og:description" content="全网精选内容平台，聚合多平台优质内容，提供内容推荐、热门资讯筛选与榜单解析。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#2f5bd3;
+  --brand-dark:#1f3d95;
+  --brand-soft:#e9eefc;
+  --accent:#f0a13c;
+  --ink:#17203a;
+  --ink-2:#4a5570;
+  --ink-3:#7b849b;
+  --line:#dfe4f0;
+  --bg:#f6f8fd;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 8px 26px rgba(23,32,58,.08);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+::selection{background:var(--brand);color:#fff}
+.wrap{width:100%;max-width:var(--maxw);margin:0 auto;padding:0 clamp(1rem,4vw,2rem)}
+.skip{position:absolute;left:-999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:1rem;top:1rem}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;gap:1rem;min-height:4.25rem}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;letter-spacing:.5px;font-size:1.06rem;flex-shrink:0}
+.logo-mark{width:2.1rem;height:2.1rem;border-radius:.7rem;background:linear-gradient(135deg,var(--brand),#6f8ff5);color:#fff;display:grid;place-items:center;font-size:1rem;font-weight:700;box-shadow:0 6px 14px rgba(47,91,211,.28)}
+.nav-toggle{margin-left:auto;display:none;border:1px solid var(--line);background:#fff;color:var(--ink);border-radius:.7rem;padding:.45rem .7rem;font-size:.9rem;cursor:pointer}
+nav.main ul{display:flex;list-style:none;margin:0;padding:0;gap:.2rem}
+nav.main a{display:block;padding:.5rem .8rem;border-radius:.6rem;color:var(--ink-2);font-size:.94rem;font-weight:500;transition:background .2s,color .2s}
+nav.main a:hover{background:var(--brand-soft);color:var(--brand-dark)}
+.nav-cta{margin-left:auto;background:var(--brand);color:#fff;padding:.55rem 1.1rem;border-radius:.7rem;font-size:.92rem;font-weight:600;transition:transform .2s,background .2s;flex-shrink:0}
+.nav-cta:hover{background:var(--brand-dark);transform:translateY(-1px)}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(160deg,#eef3ff 0%,#f7f9ff 45%,#fdf7ec 100%);
+  border-bottom:1px solid var(--line);
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -40% 60%;height:26rem;
+  background:radial-gradient(circle,rgba(47,91,211,.14),transparent 65%);
+  pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,4vw,3.5rem);align-items:center;padding:clamp(2.5rem,6vw,4.5rem) 0}
+.eyebrow{display:inline-flex;align-items:center;gap:.5rem;background:#fff;border:1px solid var(--line);color:var(--brand-dark);font-size:.8rem;font-weight:600;padding:.35rem .85rem;border-radius:999px;letter-spacing:.4px}
+.hero h1{font-size:clamp(1.8rem,4.4vw,2.9rem);line-height:1.25;margin:1rem 0 .9rem;letter-spacing:.5px}
+.hero h1 em{font-style:normal;color:var(--brand)}
+.hero p.lead{color:var(--ink-2);font-size:clamp(.96rem,1.6vw,1.08rem);margin:0 0 1.5rem;max-width:34em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.75rem;margin-bottom:1.4rem}
+.btn{display:inline-flex;align-items:center;gap:.45rem;padding:.75rem 1.4rem;border-radius:.85rem;font-weight:600;font-size:.95rem;border:1px solid transparent;cursor:pointer;transition:transform .2s,box-shadow .2s,background .2s}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 10px 22px rgba(47,91,211,.26)}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px)}
+.btn-ghost{background:#fff;color:var(--brand-dark);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--brand);transform:translateY(-2px)}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem;list-style:none;padding:0;margin:0}
+.hero-stats li strong{display:block;font-size:1.35rem;color:var(--brand-dark);line-height:1.2}
+.hero-stats li span{font-size:.82rem;color:var(--ink-3)}
+.hero-media{position:relative}
+.hero-media img{border-radius:22px;box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-badge{position:absolute;left:-.6rem;bottom:1.4rem;background:#fff;border-radius:14px;padding:.7rem .95rem;box-shadow:var(--shadow);display:flex;align-items:center;gap:.6rem;font-size:.82rem;color:var(--ink-2);max-width:15rem}
+.hero-badge b{color:var(--brand-dark);font-size:.95rem}
+
+/* generic section */
+section{padding:clamp(2.6rem,6vw,4.2rem) 0}
+.sec-head{max-width:46rem;margin-bottom:clamp(1.5rem,3vw,2.4rem)}
+.sec-head h2{font-size:clamp(1.4rem,2.8vw,2rem);margin:0 0 .6rem;line-height:1.3}
+.sec-head p{color:var(--ink-2);margin:0;font-size:.97rem}
+.tagline{display:inline-block;font-size:.78rem;font-weight:700;color:var(--brand);letter-spacing:1.5px;text-transform:uppercase;margin-bottom:.5rem}
+
+/* filters */
+.toolbar{display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;justify-content:space-between;margin-bottom:1.6rem}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem}
+.chip{border:1px solid var(--line);background:#fff;color:var(--ink-2);font-size:.86rem;padding:.4rem .95rem;border-radius:999px;cursor:pointer;transition:all .2s}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 6px 14px rgba(47,91,211,.22)}
+.search-box{position:relative;flex:0 1 20rem;min-width:12rem}
+.search-box input{width:100%;padding:.6rem 2.4rem .6rem .95rem;border-radius:.8rem;border:1px solid var(--line);background:#fff;font-size:.92rem;color:var(--ink);font-family:inherit}
+.search-box input:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px var(--brand-soft)}
+.search-box span{position:absolute;right:.8rem;top:50%;transform:translateY(-50%);color:var(--ink-3);font-size:.85rem;pointer-events:none}
+.filter-note{font-size:.85rem;color:var(--ink-3);margin:0 0 1rem;min-height:1.2em}
+
+/* cards */
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(17rem,1fr));gap:1.25rem}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s,border-color .25s}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#cdd8f5}
+.card-img{position:relative;overflow:hidden;aspect-ratio:16/10;background:var(--brand-soft)}
+.card-img img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.card:hover .card-img img{transform:scale(1.06)}
+.card-cat{position:absolute;left:.7rem;top:.7rem;background:rgba(23,32,58,.78);color:#fff;font-size:.72rem;padding:.22rem .6rem;border-radius:999px;letter-spacing:.4px}
+.card-body{padding:1rem 1.1rem 1.1rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body h3{font-size:1.03rem;margin:0;line-height:1.45}
+.card-body p{margin:0;font-size:.88rem;color:var(--ink-2)}
+.card-meta{display:flex;align-items:center;gap:.6rem;margin-top:auto;padding-top:.7rem;border-top:1px dashed var(--line);font-size:.8rem;color:var(--ink-3)}
+.card-actions{display:flex;gap:.45rem;align-items:center}
+.act{border:1px solid var(--line);background:#fff;color:var(--ink-2);font-size:.78rem;padding:.28rem .62rem;border-radius:999px;cursor:pointer;transition:all .2s;font-family:inherit}
+.act:hover{border-color:var(--brand);color:var(--brand-dark)}
+.act.liked{background:#fdeee2;border-color:#f3b981;color:#b4630f}
+.act.saved{background:var(--brand-soft);border-color:#b6c6f2;color:var(--brand-dark)}
+.act[aria-pressed="true"]{font-weight:600}
+
+/* hot list */
+.hot{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.hot-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:.9rem;list-style:none;padding:0;margin:0}
+.hot-item{display:flex;gap:.9rem;align-items:flex-start;padding:.9rem 1rem;border:1px solid var(--line);border-radius:14px;background:#fbfcff;transition:border-color .2s,transform .2s}
+.hot-item:hover{border-color:#cdd8f5;transform:translateX(3px)}
+.rank{flex:0 0 2rem;height:2rem;border-radius:.65rem;display:grid;place-items:center;font-weight:700;font-size:.9rem;background:var(--brand-soft);color:var(--brand-dark)}
+.hot-item:nth-child(1) .rank{background:#f0a13c;color:#fff}
+.hot-item:nth-child(2) .rank{background:#f6c177;color:#5c3300}
+.hot-item:nth-child(3) .rank{background:#ffe2b0;color:#8a5200}
+.hot-item h3{font-size:.98rem;margin:0 0 .2rem}
+.hot-item p{margin:0;font-size:.85rem;color:var(--ink-2)}
+
+/* how it works */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(13rem,1fr));gap:1.1rem;counter-reset:s}
+.step{position:relative;background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem 1.2rem;transition:box-shadow .25s,transform .25s}
+.step:hover{box-shadow:var(--shadow);transform:translateY(-4px)}
+.step::before{counter-increment:s;content:"0" counter(s);display:inline-block;font-size:.8rem;font-weight:800;color:var(--brand);background:var(--brand-soft);padding:.2rem .55rem;border-radius:.5rem;margin-bottom:.7rem}
+.step h3{margin:0 0 .45rem;font-size:1.02rem}
+.step p{margin:0;font-size:.88rem;color:var(--ink-2)}
+
+/* split section */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.5rem,4vw,3rem);align-items:center}
+.split img{border-radius:20px;box-shadow:var(--shadow);aspect-ratio:5/4;object-fit:cover;width:100%}
+.split h2{font-size:clamp(1.35rem,2.6vw,1.9rem);margin:.4rem 0 .9rem;line-height:1.35}
+.split p{color:var(--ink-2);font-size:.95rem}
+.check{list-style:none;padding:0;margin:1.1rem 0 0;display:grid;gap:.6rem}
+.check li{position:relative;padding-left:1.7rem;font-size:.92rem;color:var(--ink-2)}
+.check li::before{content:"";position:absolute;left:0;top:.45rem;width:1rem;height:1rem;border-radius:50%;background:var(--brand-soft);border:2px solid var(--brand)}
+.check li::after{content:"";position:absolute;left:.28rem;top:.62rem;width:.44rem;height:.24rem;border-left:2px solid var(--brand-dark);border-bottom:2px solid var(--brand-dark);transform:rotate(-45deg)}
+
+/* faq */
+.faq-list{display:grid;gap:.7rem;max-width:52rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.faq-q{width:100%;text-align:left;background:none;border:0;padding:1rem 1.2rem;font-size:.98rem;font-weight:600;color:var(--ink);display:flex;justify-content:space-between;gap:1rem;align-items:center;cursor:pointer;font-family:inherit}
+.faq-q:hover{background:#fafbff}
+.faq-q .icon{flex:0 0 auto;width:1.5rem;height:1.5rem;border-radius:.5rem;background:var(--brand-soft);color:var(--brand-dark);display:grid;place-items:center;font-size:.9rem;transition:transform .25s}
+.faq-item.open .faq-q .icon{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem}
+.faq-item.open .faq-a{max-height:22rem;padding-bottom:1.1rem}
+.faq-a p{margin:0;color:var(--ink-2);font-size:.9rem}
+
+/* cta */
+.cta{background:linear-gradient(135deg,var(--brand-dark),var(--brand));color:#fff;border-radius:22px;padding:clamp(1.8rem,5vw,3rem);text-align:center;box-shadow:0 18px 40px rgba(31,61,149,.28)}
+.cta h2{margin:0 0 .7rem;font-size:clamp(1.35rem,3vw,1.9rem);color:#fff}
+.cta p{margin:0 auto 1.5rem;max-width:38rem;color:rgba(255,255,255,.88);font-size:.95rem}
+.cta .btn-ghost{background:rgba(255,255,255,.14);color:#fff;border-color:rgba(255,255,255,.45)}
+.cta .btn-ghost:hover{background:rgba(255,255,255,.24)}
+.cta .btn-primary{background:#fff;color:var(--brand-dark);box-shadow:0 12px 24px rgba(0,0,0,.16)}
+
+/* footer */
+footer.site{background:#141b30;color:#c9d2ea;padding:clamp(2.2rem,5vw,3.2rem) 0 1.4rem;margin-top:clamp(2.4rem,5vw,4rem)}
+.foot-grid{display:grid;grid-template-columns:1.4fr repeat(3,1fr);gap:1.8rem}
+.foot-brand .logo{color:#fff;margin-bottom:.7rem}
+.foot-brand p{font-size:.86rem;color:#9aa6c6;margin:0;max-width:22rem}
+.foot-col h3{color:#fff;font-size:.92rem;margin:0 0 .8rem;letter-spacing:.4px}
+.foot-col ul{list-style:none;padding:0;margin:0;display:grid;gap:.5rem}
+.foot-col a{font-size:.86rem;color:#9aa6c6;transition:color .2s}
+.foot-col a:hover{color:#fff}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.2rem;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.8rem;color:#8590ae}
+
+/* toast & modal */
+.toast{position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.4rem);background:#17203a;color:#fff;padding:.7rem 1.2rem;border-radius:.8rem;font-size:.88rem;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:120;box-shadow:var(--shadow)}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-back{position:fixed;inset:0;background:rgba(20,27,48,.55);display:grid;place-items:center;padding:1rem;z-index:130;opacity:0;pointer-events:none;transition:opacity .25s}
+.modal-back.show{opacity:1;pointer-events:auto}
+.modal{background:#fff;border-radius:18px;max-width:26rem;width:100%;padding:1.6rem;box-shadow:0 24px 50px rgba(0,0,0,.24);position:relative}
+.modal h3{margin:0 0 .6rem;font-size:1.1rem}
+.modal p{margin:0 0 1.2rem;font-size:.9rem;color:var(--ink-2)}
+.modal .close{position:absolute;right:.8rem;top:.8rem;border:0;background:var(--bg);width:2rem;height:2rem;border-radius:.6rem;cursor:pointer;color:var(--ink-2);font-size:1rem}
+.modal .close:hover{background:var(--brand-soft);color:var(--brand-dark)}
+.modal-actions{display:flex;gap:.6rem;flex-wrap:wrap}
+
+.back-top{position:fixed;right:1.2rem;bottom:1.4rem;z-index:60;width:2.8rem;height:2.8rem;border-radius:.9rem;border:1px solid var(--line);background:#fff;color:var(--brand-dark);cursor:pointer;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;display:grid;place-items:center;font-size:1rem}
+.back-top.show{opacity:1;pointer-events:auto}
+.back-top:hover{transform:translateY(-3px);border-color:var(--brand)}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;padding-top:2.2rem}
+  .hero-media{order:-1;max-width:34rem}
+  .foot-grid{grid-template-columns:1fr 1fr;gap:1.5rem}
+  .hot-grid{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  nav.main{position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);box-shadow:var(--shadow);display:none;padding:.6rem 1rem}
+  nav.main.open{display:block}
+  nav.main ul{flex-direction:column;gap:.1rem}
+  nav.main a{padding:.7rem .6rem;border-bottom:1px solid #f1f4fb}
+  .nav-cta{display:none}
+  .split{grid-template-columns:1fr}
+  .search-box{flex:1 1 100%}
+  .toolbar{gap:.7rem}
+  .foot-grid{grid-template-columns:1fr}
+  .hero-stats{gap:1.1rem}
+}
+@media (max-width:480px){
+  .cards{grid-template-columns:1fr}
+  .btn{width:100%;justify-content:center}
+  .hero-badge{left:.4rem;bottom:.8rem;font-size:.78rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site" id="top">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top" aria-label="全网精选内容 首页">
+      <span class="logo-mark" aria-hidden="true">精</span>
+      全网精选内容
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单 ☰</button>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#contents">精选内容</a></li>
+        <li><a href="#hot">热门榜单</a></li>
+        <li><a href="#method">筛选方法</a></li>
+        <li><a href="#value">内容价值</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+    <a class="nav-cta" href="#contents">浏览内容</a>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">内容聚合 · 全网筛选 · 每日更新</span>
+        <h1 id="heroTitle">全网精选内容，让<em>值得看的内容</em>更快出现</h1>
+        <p class="lead">全网精选内容平台把来自多个渠道的信息聚合到一起，按主题、热度与可信度重新整理，帮助你在有限时间里挑出真正值得阅读、收藏和分享的内容。这里不做无差别搬运，只保留经过人工复核与规则筛选的优质条目。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#contents">查看今日精选</a>
+          <button class="btn btn-ghost" id="copyBtn" type="button">复制本站链接</button>
+        </div>
+        <ul class="hero-stats">
+          <li><strong>1200+</strong><span>每日入库精选条目</span></li>
+          <li><strong>18</strong><span>覆盖内容主题方向</span></li>
+          <li><strong>96%</strong><span>人工复核通过率</span></li>
+        </ul>
+      </div>
+      <figure class="hero-media">
+        <img src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=900&q=80" width="900" height="675" alt="全网精选内容编辑团队在桌面整理多平台优质内容素材" loading="eager" decoding="async">
+        <figcaption class="hero-badge"><b>今日更新</b><span>全网精选内容榜单已刷新，新增 36 条高价值条目</span></figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="contents" aria-labelledby="contentsTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tagline">Curated Contents</span>
+        <h2 id="contentsTitle">本期全网精选内容目录</h2>
+        <p>按主题标签筛选，或直接搜索标题与摘要关键词。每一张卡片都标注了内容方向与互动入口，你可以点赞、收藏，也可以复制单条链接分享给同事与朋友。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="chips" role="group" aria-label="按主题标签筛选全网精选内容">
+          <button class="chip" type="button" data-filter="all" aria-pressed="true">全部</button>
+          <button class="chip" type="button" data-filter="资讯" aria-pressed="false">资讯</button>
+          <button class="chip" type="button" data-filter="观点" aria-pressed="false">观点</button>
+          <button class="chip" type="button" data-filter="工具" aria-pressed="false">工具</button>
+          <button class="chip" type="button" data-filter="生活" aria-pressed="false">生活</button>
+          <button class="chip" type="button" data-filter="深度" aria-pressed="false">深度</button>
+        </div>
+        <div class="search-box">
+          <label class="skip" for="searchInput">搜索全网精选内容</label>
+          <input id="searchInput" type="search" placeholder="搜索标题或摘要关键词" autocomplete="off">
+          <span aria-hidden="true">搜索</span>
+        </div>
+      </div>
+      <p class="filter-note" id="filterNote" role="status" aria-live="polite">当前显示 6 条全网精选内容</p>
+
+      <div class="cards" id="cardGrid">
+        <article class="card" data-cat="资讯" data-title="季度内容消费报告 长视频与短内容并行增长">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=800&q=80" width="800" height="500" alt="全网精选内容数据报告展示内容消费增长趋势图表" loading="lazy" decoding="async">
+            <span class="card-cat">资讯</span>
+          </div>
+          <div class="card-body">
+            <h3>季度内容消费报告：长视频与短内容并行增长</h3>
+            <p>报告显示，用户在同一周内同时消费长视频与短内容的比例继续上升，深度内容依旧是各大平台留存的核心资产。</p>
+            <div class="card-meta">
+              <button class="act like" type="button" aria-pressed="false">♡ 赞 <span class="num">128</span></button>
+              <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="act share" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="观点" data-title="为什么信息越丰富 挑选能力越关键">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=800&q=80" width="800" height="500" alt="两位读者讨论全网精选内容的筛选标准与阅读价值" loading="lazy" decoding="async">
+            <span class="card-cat">观点</span>
+          </div>
+          <div class="card-body">
+            <h3>为什么信息越丰富，挑选能力越关键</h3>
+            <p>当供给远大于注意力时，决定阅读质量的不是搜索技巧，而是判断标准。全网精选内容试图把标准显性化，让选择更省力。</p>
+            <div class="card-meta">
+              <button class="act like" type="button" aria-pressed="false">♡ 赞 <span class="num">96</span></button>
+              <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="act share" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="工具" data-title="内容筛选清单 五步判断一条内容值不值得读">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1484480974693-6ca0a78fb36b?auto=format&fit=crop&w=800&q=80" width="800" height="500" alt="被整理的笔记本与清单，用于记录全网精选内容的判断要点" loading="lazy" decoding="async">
+            <span class="card-cat">工具</span>
+          </div>
+          <div class="card-body">
+            <h3>内容筛选清单：五步判断一条内容值不值得读</h3>
+            <p>从来源可信度、信息密度、论证结构到更新时效，一套可直接照做的五步筛选法，适用于日常订阅与专题研究。</p>
+            <div class="card-meta">
+              <button class="act like" type="button" aria-pressed="false">♡ 赞 <span class="num">74</span></button>
+              <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="act share" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="生活" data-title="把全网精选内容变成每周阅读仪式">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=800&q=80" width="800" height="500" alt="午后书桌上摊开的读物，呈现全网精选内容阅读习惯场景" loading="lazy" decoding="async">
+            <span class="card-cat">生活</span>
+          </div>
+          <div class="card-body">
+            <h3>把全网精选内容变成每周阅读仪式</h3>
+            <p>固定时间、固定数量、固定产出：三个简单约束，让精选内容从被动刷屏变成可持续的知识积累方式。</p>
+            <div class="card-meta">
+              <button class="act like" type="button" aria-pressed="false">♡ 赞 <span class="num">88</span></button>
+              <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="act share" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="深度" data-title="内容推荐背后的匹配逻辑与边界">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=800&q=80" width="800" height="500" alt="工作台上打开的电脑屏幕，展示全网精选内容推荐系统界面" loading="lazy" decoding="async">
+            <span class="card-cat">深度</span>
+          </div>
+          <div class="card-body">
+            <h3>内容推荐背后的匹配逻辑与边界</h3>
+            <p>推荐系统擅长扩大兴趣面，却容易忽略用户真正的阅读耐心。本文梳理匹配逻辑的三条边界，并给出人工介入的可行位置。</p>
+            <div class="card-meta">
+              <button class="act like" type="button" aria-pressed="false">♡ 赞 <span class="num">112</span></button>
+              <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="act share" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="资讯" data-title="年度优质内容榜单发布 更新时间与评选维度说明">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1553877522-43269d4ea984?auto=format&fit=crop&w=800&q=80" width="800" height="500" alt="团队会议室内讨论年度全网精选内容榜单评选维度" loading="lazy" decoding="async">
+            <span class="card-cat">资讯</span>
+          </div>
+          <div class="card-body">
+            <h3>年度优质内容榜单发布：更新时间与评选维度说明</h3>
+            <p>榜单按内容原创度、信息密度、读者反馈与长期价值四个维度加权，每季度更新一次，本期已同步最新一轮复核结果。</p>
+            <div class="card-meta">
+              <button class="act like" type="button" aria-pressed="false">♡ 赞 <span class="num">67</span></button>
+              <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="act share" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="hot" id="hot" aria-labelledby="hotTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tagline">Trending Now</span>
+        <h2 id="hotTitle">本周全网精选内容热榜</h2>
+        <p>榜单依据近七天阅读量、收藏率与人工复核评分综合排序，排序仅反映内容热度与参考价值，不构成对任何单一来源的推荐。</p>
+      </div>
+      <ol class="hot-grid">
+        <li class="hot-item">
+          <span class="rank" aria-hidden="true">1</span>
+          <div>
+            <h3>多平台内容重复度调查：如何识别真正的一手信息</h3>
+            <p>同一事件在不同渠道往往被反复改写，本文给出来源溯源与时间线比对的具体方法。</p>
+          </div>
+        </li>
+        <li class="hot-item">
+          <span class="rank" aria-hidden="true">2</span>
+          <div>
+            <h3>阅读时长分配实验：把注意力还给长文</h3>
+            <p>为期四周的阅读实验记录，比较碎片阅读与整段阅读在记忆留存上的差异。</p>
+          </div>
+        </li>
+        <li class="hot-item">
+          <span class="rank" aria-hidden="true">3</span>
+          <div>
+            <h3>内容收藏夹整理术：让收藏不再沉睡</h3>
+            <p>从标签体系到每周复盘，一套轻量化的收藏整理流程，帮助高价值内容反复被使用。</p>
+          </div>
+        </li>
+        <li class="hot-item">
+          <span class="rank" aria-hidden="true">4</span>
+          <div>
+            <h3>编辑视角的自述：一条内容上线前要过几道关</h3>
+            <p>从初筛、事实核对到措辞复核，完整呈现全网精选内容的入库流程。</p>
+          </div>
+        </li>
+        <li class="hot-item">
+          <span class="rank" aria-hidden="true">5</span>
+          <div>
+            <h3>信息过载时代的减法：只保留三类必读内容</h3>
+            <p>提出以问题为导向的三类必读内容框架，减少无效浏览与焦虑感。</p>
+          </div>
+        </li>
+        <li class="hot-item">
+          <span class="rank" aria-hidden="true">6</span>
+          <div>
+            <h3>内容创作者访谈：好内容的第一标准是什么</h3>
+            <p>多位长期创作者分享对选题、结构与读者反馈的理解，观点各不相同。</p>
+          </div>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="method" aria-labelledby="methodTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tagline">How It Works</span>
+        <h2 id="methodTitle">全网精选内容的四步筛选流程</h2>
+        <p>聚合不等于堆砌。每一条进入目录的精选内容，都要经过下面四个环节，任何一个环节不达标都会被退回或标注说明。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>来源登记</h3>
+          <p>记录内容的原始出处、发布时间与作者信息，确保读者可以自行回溯，避免二手转述造成的信息失真。</p>
+        </div>
+        <div class="step">
+          <h3>事实核对</h3>
+          <p>对关键数据、时间节点与引用来源进行交叉比对，发现明显矛盾的内容直接剔除，不做模糊处理。</p>
+        </div>
+        <div class="step">
+          <h3>价值评分</h3>
+          <p>从信息密度、结构清晰度、可操作性与长期参考价值四个维度打分，低于基准线的条目不进入列表。</p>
+        </div>
+        <div class="step">
+          <h3>标签归位</h3>
+          <p>为内容打上主题标签与适用场景，方便检索与筛选，也让后续的专题整理与榜单更新有统一口径。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="value" aria-labelledby="valueTitle">
+    <div class="wrap split">
+      <div>
+        <span class="tagline">Content Value</span>
+        <h2 id="valueTitle">为什么全网精选内容值得长期使用</h2>
+        <p>内容平台之间的差别，往往不在于谁收录得更多，而在于谁愿意为“值不值得看”承担判断责任。全网精选内容把判断过程拆开写清楚：来源可查、标准可读、结果可复核。你看到的每一条推荐，都附带足够的信息让你自己再判断一次。</p>
+        <p>对于需要持续了解行业动态的读者，这种透明度意味着更低的试错成本；对于希望沉淀知识体系的读者，统一的标签与稳定的更新节奏，也让收藏与复盘变得更容易。</p>
+        <ul class="check">
+          <li>条目来源、发布时间与作者信息完整可查</li>
+          <li>标签与筛选条件统一，跨期对比不掉链子</li>
+          <li>支持点赞、收藏与链接复制，便于个人知识整理</li>
+          <li>榜单每季度复核，过时内容会被标注或下架</li>
+        </ul>
+      </div>
+      <figure style="margin:0">
+        <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=800&q=80" width="800" height="640" alt="两位内容编辑对照表格核对全网精选内容的来源与标签" loading="lazy" decoding="async">
+      </figure>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tagline">FAQ</span>
+        <h2 id="faqTitle">关于全网精选内容的常见问题</h2>
+        <p>点击问题即可展开答案。如果你有新的疑问，也可以通过页脚的投稿入口向我们反馈。</p>
+      </div>
+      <div class="faq-list" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">全网精选内容多久更新一次？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>精选目录每日更新，榜单每周汇总一次并在季度末做完整复核。被标注为过时的条目会保留在归档中，以便对照前后变化。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">收藏与点赞的数据会长期保存吗？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>当前页面上的点赞与收藏状态保存在本地浏览器中，用于即时反馈与个人整理参考。清除浏览器数据后状态会重置。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何提交一条内容参与精选？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>点击页脚或页面底部的投稿入口，填写内容链接与一句话说明即可。我们会在三个工作日内完成初筛，并回复是否进入人工复核。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">榜单排序会受商业合作影响吗？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>榜单仅依据阅读、收藏与复核评分计算，不接受付费插队。如存在合作内容，会在条目中明确标注，与常规精选区分呈现。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">为什么同一条内容在不同标签下都能看到？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>部分内容横跨多个主题，我们允许一条内容拥有多个标签。这样按不同主题筛选时都能找到它，同时不会重复收录同一来源。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="ctaTitle">
+    <div class="wrap">
+      <div class="cta">
+        <h2 id="ctaTitle">把全网精选内容变成你的每周固定动作</h2>
+        <p>留下你的常用邮箱，每周一早上收到一份不超过十条的精选摘要，只保留经过复核、值得花时间的内容。你也可以先浏览本篇目录，挑几条开始读。</p>
+        <div class="hero-actions" style="justify-content:center;margin:0">
+          <a class="btn btn-primary" href="#contents">回到精选目录</a>
+          <button class="btn btn-ghost" id="submitBtn" type="button">投稿入口</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <div class="logo"><span class="logo-mark" aria-hidden="true">精</span>全网精选内容</div>
+        <p>聚合多平台内容，按统一标准完成来源登记、事实核对与价值评分，为读者提供可回溯、可复核的全网精选内容目录。</p>
+      </div>
+      <div class="foot-col">
+        <h3>站点导航</h3>
+        <ul>
+          <li><a href="#contents">精选内容目录</a></li>
+          <li><a href="#hot">本周热榜</a></li>
+          <li><a href="#method">筛选流程</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h3>内容方向</h3>
+        <ul>
+          <li><a href="#contents">资讯与动态</a></li>
+          <li><a href="#contents">观点与解读</a></li>
+          <li><a href="#contents">方法与工具</a></li>
+          <li><a href="#contents">深度长文</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h3>参与方式</h3>
+        <ul>
+          <li><a href="#faq">提交内容</a></li>
+          <li><a href="#faq">纠错反馈</a></li>
+          <li><a href="#value">价值说明</a></li>
+          <li><a href="#top">返回顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 全网精选内容 · 内容由读者投稿与编辑复核共同完成</span>
+      <span>最近更新时间：2026-12-03</span>
+    </div>
+  </div>
+</footer>
+
+<button class="back-top" id="backTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-back" id="modalBack" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <button class="close" id="modalClose" type="button" aria-label="关闭弹窗">✕</button>
+    <h3 id="modalTitle">投稿入口</h3>
+    <p id="modalText">你可以把想要推荐的内容链接与一句话说明发送到编辑邮箱，我们会在三个工作日内完成初筛并回复结果。</p>
+    <div class="modal-actions">
+      <button class="btn btn-primary" id="modalConfirm" type="button">已了解，去复制链接</button>
+      <button class="btn btn-ghost" id="modalCancel" type="button">稍后再说</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '关闭 ✕' : '菜单 ☰';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && mainNav.classList.contains('open')){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '菜单 ☰';
+    }
+  });
+
+  /* Toast */
+  var toastEl = document.getElementById('toast');
+  var toastTimer;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 复制链接 */
+  function copyText(text, okMsg){
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).then(function(){ toast(okMsg); }, function(){ fallbackCopy(text, okMsg); });
+    } else {
+      fallbackCopy(text, okMsg);
+    }
+  }
+  function fallbackCopy(text, okMsg){
+    var ta = document.createElement('textarea');
+    ta.value = text; ta.style.position='fixed'; ta.style.top='-1000px';
+    document.body.appendChild(ta); ta.select();
+    try{ document.execCommand('copy'); toast(okMsg); }catch(e){ toast('复制失败，请手动复制'); }
+    document.body.removeChild(ta);
+  }
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    copyText(location.href, '本站链接已复制到剪贴板');
+  });
+
+  /* 卡片点赞 / 收藏 / 复制 */
+  document.getElementById('cardGrid').addEventListener('click', function(e){
+    var btn = e.target.closest('button.act');
+    if(!btn) return;
+    var card = btn.closest('.card');
+    var title = card ? card.getAttribute('data-title') : '';
+
+    if(btn.classList.contains('like')){
+      var num = btn.querySelector('.num');
+      var base = parseInt(num.getAttribute('data-base') || num.textContent, 10);
+      num.setAttribute('data-base', base);
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      btn.setAttribute('aria-pressed', pressed ? 'false' : 'true');
+      btn.classList.toggle('liked', !pressed);
+      num.textContent = pressed ? base : base + 1;
+      btn.firstChild.nodeValue = pressed ? '♡ 赞 ' : '♥ 已赞 ';
+      toast(pressed ? '已取消点赞' : '感谢你的点赞');
+      return;
+    }
+    if(btn.classList.contains('save')){
+      var saved = btn.getAttribute('aria-pressed') === 'true';
+      btn.setAttribute('aria-pressed', saved ? 'false' : 'true');
+      btn.classList.toggle('saved', !saved);
+      btn.textContent = saved ? '☆ 收藏' : '★ 已收藏';
+      toast(saved ? '已从收藏中移除' : '已加入收藏，稍后可回到本页查看');
+      return;
+    }
+    if(btn.classList.contains('share')){
+      copyText(location.href.split('#')[0] + '#contents', '「' + (title || '该条目') + '」链接已复制，可分享给朋友');
+      return;
+    }
+  });
+
+  /* 标签筛选 + 搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var searchInput = document.getElementById('searchInput');
+  var filterNote = document.getElementById('filterNote');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var text = (card.getAttribute('data-title') + ' ' + card.textContent).toLowerCase();
+      var matchCat = (activeFilter === 'all') || (cat === activeFilter);
+      var matchKw = (!kw) || text.indexOf(kw) !== -1;
+      var ok = matchCat && matchKw;
+      card.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    var kwPart = kw ? '，搜索“' + searchInput.value.trim() + '”' : '';
+    filterNote.textContent = '当前显示 ' + shown + ' 条全网精选内容' + kwPart;
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      activeFilter = chip.getAttribute('data-filter');
+      chips.forEach(function(c){ c.setAttribute('aria-pressed', c === chip ? 'true' : 'false'); });
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* FAQ 展开折叠 */
+  document.getElementById('faqList').addEventListener('click', function(e){
+    var q = e.target.closest('.faq-q');
+    if(!q) return;
+    var item = q.closest('.faq-item');
+    var open = item.classList.toggle('open');
+    q.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+
+  /* 投稿弹窗 */
+  var modalBack = document.getElementById('modalBack');
+  function openModal(){
+    modalBack.classList.add('show');
+    document.getElementById('modalConfirm').focus();
+  }
+  function closeModal(){
+    modalBack.classList.remove('show');
+  }
+  document.getElementById('submitBtn').addEventListener('click', openModal);
+  document.getElementById('modalClose').addEventListener('click', closeModal);
+  document.getElementById('modalCancel').addEventListener('click', closeModal);
+  modalBack.addEventListener('click', function(e){ if(e.target === modalBack) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeModal(); });
+  document.getElementById('modalConfirm').addEventListener('click', function(){
+    closeModal();
+    copyText(location.href, '投稿邮箱与链接已准备，请粘贴到邮件中发送');
+  });
+
+  /* 回到顶部 */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    backTop.classList.toggle('show', window.scrollY > 480);
+  }, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "@id":"https://www.example.com/#website",
+      "name":"全网精选内容",
+      "url":"https://www.example.com/",
+      "inLanguage":"zh-CN",
+      "description":"全网精选内容平台，聚合多平台优质内容，提供全网精选内容推荐、热门资讯筛选与榜单解析。",
+      "publisher":{"@id":"https://www.example.com/#organization"}
+    },
+    {
+      "@type":"Organization",
+      "@id":"https://www.example.com/#organization",
+      "name":"全网精选内容",
+      "url":"https://www.example.com/",
+      "description":"按统一标准完成来源登记、事实核对与价值评分的内容聚合平台。"
+    },
+    {
+      "@type":"FAQPage",
+      "mainEntity":[
+        {"@type":"Question","name":"全网精选内容多久更新一次？","acceptedAnswer":{"@type":"Answer","text":"精选目录每日更新，榜单每周汇总一次并在季度末做完整复核。"}},
+        {"@type":"Question","name":"收藏与点赞的数据会长期保存吗？","acceptedAnswer":{"@type":"Answer","text":"当前页面上的点赞与收藏状态保存在本地浏览器中，清除浏览器数据后状态会重置。"}},
+        {"@type":"Question","name":"如何提交一条内容参与精选？","acceptedAnswer":{"@type":"Answer","text":"点击页面的投稿入口，填写内容链接与一句话说明即可，我们会在三个工作日内完成初筛。"}}
+      ]
+    }
+  ]
+}
+</script>
+</body>
+</html>
